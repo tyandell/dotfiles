@@ -12,3 +12,7 @@
 
 - Never suggest plugins, extensions, LSP servers, MCP servers or skills to install or load, and don't auto-detect what I might want and recommend it. If I want one, I'll ask for it.
 - This doesn't restrict skills that are already installed globally or in the current repo; keep using those as normal.
+
+## Browser automation
+
+- Don't drive a browser (Playwright, Puppeteer, Selenium, Chrome extensions, in-app browsers or similar) unless I ask for it. Don't assume it's available or wanted, including for checking your own work; I almost never want it.
