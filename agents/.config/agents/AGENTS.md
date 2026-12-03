@@ -16,3 +16,7 @@
 ## Browser automation
 
 - Don't drive a browser (Playwright, Puppeteer, Selenium, Chrome extensions, in-app browsers or similar) unless I ask for it. Don't assume it's available or wanted, including for checking your own work; I almost never want it.
+
+## Git
+
+- When I ask you to commit or push, use the current branch, including main. Don't create a new branch unless I ask for one.
