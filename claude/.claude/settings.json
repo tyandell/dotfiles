@@ -1,4 +1,13 @@
 {
+  "permissions": {
+    "deny": [
+      "mcp__claude_ai_Claude_Docs",
+      "Artifact",
+      "ArtifactComments",
+      "ArtifactData"
+    ]
+  },
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {
@@ -13,15 +22,8 @@
       }
     ]
   },
+  "feedbackDrafts": "off",
   "autoMemoryEnabled": false,
   "theme": "dark",
-  "agentPushNotifEnabled": true,
-  "permissions": {
-    "deny": [
-      "mcp__claude_ai_Claude_Docs",
-      "Artifact",
-      "ArtifactComments",
-      "ArtifactData"
-    ]
-  }
+  "agentPushNotifEnabled": true
 }
