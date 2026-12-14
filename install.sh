@@ -63,3 +63,7 @@ ln -sf ~/.config/agents/AGENTS.md ~/.pi/agent/AGENTS.md
 fish -c "fisher update"
 
 mise install
+
+# Wi-Fi MAC address check
+# =======================
+./check-wifi-mac.sh
